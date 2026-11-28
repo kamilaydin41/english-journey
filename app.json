@@ -1,1 +1,32 @@
-{"expo":{"name":"English Journey","slug":"english-journey","version":"1.0.0","orientation":"portrait","icon":"./assets/icon.png","userInterfaceStyle":"light","splash":{"backgroundColor":"#10172A"},"scheme":"englishjourney","ios":{"supportsTablet":true,"bundleIdentifier":"com.englishjourney.app"},"android":{"package":"com.englishjourney.app","adaptiveIcon":{"backgroundColor":"#10172A"}},"plugins":["expo-router"],"extra":{"eas":{"projectId":"REPLACE_WITH_EAS_PROJECT_ID"}}}}
+{
+  "expo": {
+    "name": "English Journey",
+    "slug": "english-journey",
+    "version": "1.4.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#10172A"
+    },
+    "scheme": "englishjourney",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.englishjourney.app"
+    },
+    "android": {
+      "package": "com.englishjourney.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#10172A"
+      }
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "REPLACE_WITH_EAS_PROJECT_ID"
+      }
+    }
+  }
+}
