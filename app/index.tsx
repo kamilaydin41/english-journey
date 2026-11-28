@@ -1,4 +1,4 @@
-import React,{useState,useEffect} from 'react';import{ScrollView,View,Text,Pressable,StyleSheet}from'react-native';import AsyncStorage from '@react-native-async-storage/async-storage';import{lessons,dayPlan}from'../data/curriculum';
+import React,{useState,useEffect} from 'react';import {useRouter} from 'expo-router';import{ScrollView,View,Text,Pressable,StyleSheet}from'react-native';import AsyncStorage from '@react-native-async-storage/async-storage';import{lessons,dayPlan}from'../data/curriculum';
 const C={bg:'#F5F3FF',ink:'#172033',muted:'#68738A',purple:'#6D28D9',light:'#EDE9FE',green:'#16A34A',white:'#fff'};
 const Box=({children,style}:any)=><View style={[styles.box,style]}>{children}</View>;
 const Btn=({label,onPress,secondary=false}:any)=><Pressable onPress={onPress} style={[styles.btn,secondary&&{background:'#EDE9FE'}]}><Text style={[styles.btnText,secondary&&{color:C.purple}]}>{label}</Text></Pressable>;
